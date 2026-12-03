@@ -104,6 +104,7 @@ RUN Rscript /root/install-r-package.R 'benchmarkme' \
   && Rscript /root/install-r-package.R 'circlize' \
   && Rscript /root/install-r-package.R 'cluster' \
   && Rscript /root/install-r-package.R 'DescTools' \
+  && Rscript /root/install-r-package.R 'ggalluvial' \
   && Rscript /root/install-r-package.R 'hdnom' \
   && Rscript /root/install-r-package.R 'patchwork' \
   && Rscript /root/install-r-package.R 'readxl' \
